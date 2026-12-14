@@ -72,6 +72,24 @@ Automatically create a Pydantic model from a JSON
 
 ---
 
+## [Infrastructure and Self-Hosting](./infrastructure.md)
+
+Linux installation, Docker workflows, and CUDA tooling.
+
+---
+
+## [Travel and Photography Resources](./travel-and-photography.md)
+
+Destination guides and photography locations.
+
+---
+
+## [Music and DJing](./music-and-djing.md)
+
+Playlists for discovering tracks, production music libraries, and MIDI keyboard references.
+
+---
+
 ---
 
 **Disclaimer:**

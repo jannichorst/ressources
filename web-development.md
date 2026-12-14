@@ -30,3 +30,59 @@
 ## Gradients
 - [Shader Gradient](https://www.shadergradient.co) - Animated gradient designer that exports to Framer, Figma and React components
 
+## Responsive layout and UI
+
+- [CSS container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries) - MDN’s guide to styling components based on their containers.
+- [Semantic UI cards](https://semantic-ui.com/views/card.html) - Documentation and examples for the Semantic UI card component.
+- [Tailwind CSS license plate card](https://www.creative-tim.com/twcomponents/component/dutch-license-plate) - A CSS example that recreates a Dutch license plate.
+- [High-resolution website screenshots](https://megamorf.gitlab.io/2022/02/16/take-high-resolution-screenshots-of-websites/) - Chrome DevTools workflow for capturing screenshots at increased resolution.
+- [UI design tools overview](https://www.youtube.com/watch?v=FNmNFrt7g7c) - Tanmay Designs’ comparison of Figma and newer UI tools.
+- [Generating UI with prompts](https://www.youtube.com/watch?v=M-uUFLU9IFU) - DesignCode’s walkthrough with UI generation examples.
+
+## UI component libraries and effects
+
+- [Fancy Components](https://www.fancycomponents.dev/) - Animated React components and interaction examples.
+- [Forge UI](https://forgeui.in/) - Interface components and design examples.
+- [Liquid Metal](https://metal.jakubantalik.com/) - Interactive examples of an animated liquid-metal effect for the web.
+- [Replit](https://replit.com/) - Browser-based coding workspace for prototyping and deploying apps.
+- [Cursor](https://cursor.com/) - Code editor with integrated AI assistance for project changes.
+- [Design Systems Surf](https://designsystems.surf/) - Directory of design systems and component patterns to browse for reference.
+- [Design System Checklist](https://www.designsystemchecklist.com/) - Open-source checklist covering design language, components, and process.
+- [SaaS UI Illustrations](https://illustrations.saas-ui.dev/) - Illustration library for SaaS interfaces and documentation.
+- [AI Elements](https://elements.ai-sdk.dev/) - Interface components for AI application features such as chat and branch selection.
+- [ReUI](https://reui.io/) - Open-source React components and animated UI patterns.
+- [Supabase UI Library](https://supabase.com/library) - Starter UI blocks for Supabase authentication and application features.
+- [Indie UI](https://ui.indie-starter.dev/) - Styled React UI components and examples.
+- [Randoma11y](https://randoma11y.com/) - Generate color pairs and compare foreground and background contrast.
+- [Plate](https://platejs.org/) - Rich-text editor framework and ready-made components.
+- [SmoothUI](https://smoothui.dev/) - Animated components for React applications.
+- [Myna UI](https://mynaui.com/) - Interface components and icons for Tailwind CSS and shadcn/ui.
+- [Loading](https://loading.daniasyrofi.com/) - Animated loading indicators with adjustable size and colors.
+- [Lovable](https://docs.lovable.dev/introduction/welcome) - App builder for prototyping web applications with prompts and editable code.
+- [ObsidianUI](https://github.com/Atharvsinh-codez/ObsidianUI) - Animated React components built with Tailwind CSS.
+- [Bencho](https://bencho.dev/) - Interactive React component experiments and interface sounds.
+- [DialKit](https://www.dialkit.dev/) - Floating controls for tuning interface properties and animation parameters.
+- [beUI](https://beui.dev/) - Animated React components for interfaces, including AI app controls.
+- [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) - Practical guidance for refining the feel of interactions and interface details.
+- [Better Icons](https://github.com/better-auth/better-icons) - Tools for finding icons across multiple collections.
+- [Superdesign](https://github.com/superdesigndev/superdesign-skill) - Design workflows and interface generation guidance for coding agents.
+- [Anthropic frontend-design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design) - Design instructions for developing distinctive frontend interfaces.
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - Design references and workflows for interface styling and layout.
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Art direction and frontend design instructions for coding agents.
+- [Impeccable](https://impeccable.style/) - Design vocabulary and review workflows for coding agents.
+- [Emil Kowalski's design engineering skills](https://github.com/emilkowalski/skills) - Practical examples and guidance on animation and interaction details.
+- [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) - Three.js guidance for building 3D scenes and animation.
+- [Magic UI](https://magicui.design/) - Open-source animated components for React interfaces.
+- [Jam Developer Utilities](https://jam.dev/utilities) - Client-side tools for JSON, URLs, timestamps, color conversion, and common encoding tasks.
+- [GSAP](https://gsap.com/) - JavaScript animation library for interfaces and web graphics.
+- [React Bits](https://reactbits.dev/) - Animated React components, backgrounds, and text effects.
+- [Lightswind UI](https://lightswind.com/) - React interface components and page elements.
+- [Unicorn Studio](https://www.unicorn.studio/) - Visual editor for WebGL effects and interactive web graphics.
+- [mapcn](https://www.mapcn.dev/) - Open map components for React applications.
+- [Feral UI Gradients](https://feralui.dev/gradients) - Editor for gradients, shapes, and grain with image and code exports.
+- [App Store editorial featuring](https://developer.apple.com/app-store/getting-featured/) - Apple’s guidance on submitting an app for editorial consideration.
+- [Morphicons](https://github.com/guillermolg00/morphicons) - SVG icon morphing for interface animations.
+- [Thinking Orbs](https://github.com/Jakubantalik/thinking-orbs) - Animated status indicators for agent interfaces with reduced-motion support.
+- [Free for Developers](https://free-for.dev/) - Directory of services with free tiers for developers.
+- [Unslop UI](https://github.com/felipebasurto/unslop-ui) - Guidance for editing repetitive labels and copy in interfaces, charts, and dashboards.
+- [Rive](https://rive.app/) - Create and deploy interactive vector animations.

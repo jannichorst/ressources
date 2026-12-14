@@ -54,3 +54,45 @@ Just a collection of video related tools I find interesting.
   
 
 
+
+## Filmmaking and post-production
+
+- [Pro audio and lavalier tips](https://www.youtube.com/watch?v=V9DYqLo6c38) - Mark Bone’s practical audio recording tips for filmmakers.
+- [Sound effects for video editing](https://www.youtube.com/watch?v=BokT_enrUn0) - Think Media’s overview of commonly used sound effects.
+- [Premiere Pro camera zoom preset](https://www.youtube.com/watch?v=4UljzmkJhAQ) - Matthew Paquette’s quick camera zoom workflow.
+- [Realistic highlighter effect in After Effects](https://www.youtube.com/watch?v=uHl02TSDzUs) - Morris Barrier’s animated highlighter tutorial.
+- [Textured animated poster in After Effects](https://www.youtube.com/watch?v=Fdgj6_E5wi4) - Ben Marriott’s poster animation workflow.
+- [Evergreen Studios](https://www.evergreen-studios.de/) - Greenscreen studio rental in Berlin.
+- [The Racer](https://www.youtube.com/watch?v=ZieW_OSkuiQ) - DEFY Productions’ Porsche short film for cinematography reference.
+- [Tyrol from above](https://www.youtube.com/watch?v=ygfk4ozkVH4) - An aerial cinematography reel shot in the Alps with a Mavic 2 Pro.
+- [Google Veo 3 singing and music demo](https://www.youtube.com/watch?v=94KmlFYiaO8) - Examples of generated video with vocals and music.
+
+## Editing and motion graphics tools
+
+- [OpenCut](https://github.com/OpenCut-app/OpenCut) - Open-source video editor with a timeline and browser-based editing.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - Build and render videos from HTML-based compositions.
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) - Command-line program for downloading video or audio that you have permission to use.
+- [Claude Shorts](https://github.com/AgriciDaniel/claude-shorts) - Workflow for adapting long videos into vertical clips with captions.
+- [Ghost Editor](https://github.com/kurbaitaev/ghost-editor) - Editing tool for turning talking-head footage into captioned clips with motion graphics.
+- [Motion Graphics Skills](https://github.com/iart-ai/motion-skills) - Examples and reusable instructions for motion graphics, animation, and kinetic typography.
+- [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) - Directory of video-editing, rendering, and motion graphics tools for coding agents.
+- [MotionClone](https://github.com/LPengYang/MotionClone) - Research implementation for transferring reference motion to generated video.
+- [Powermove](https://github.com/iterative-computer/powermove) - Open-source motion graphics and compositing editor.
+- [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) - Tools for common FFmpeg editing operations such as trimming, captioning, and export.
+- [Concat](https://github.com/jub0t/Concat) - Open-source cross-platform video editor.
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio) - Local audio production workstation for voice generation and dubbing.
+- [Voxel text in After Effects](https://www.youtube.com/watch?v=l1bcTXQvmOY) - EasyEdit tutorial on building a voxel text effect.
+- [Chromatic aberration in After Effects](https://www.youtube.com/watch?v=ZQcv1unHbUc) - EasyEdit tutorial on creating a chromatic aberration effect.
+- [Mortiflix](https://github.com/GTKottman/mortiflix-oss) - Local workspace for step-by-step creation and review of motion graphics.
+- [Manim](https://www.manim.community/) - Python animation engine for mathematical and explanatory videos.
+- [Friction](https://friction.graphics/) - Open-source 2D motion graphics editor with keyframes and expressions.
+- [OpenToonz](https://opentoonz.github.io/e/) - Open-source frame-by-frame animation software with an exposure sheet.
+- [FreeMoCap](https://freemocap.org/) - Open-source motion capture using ordinary cameras.
+- [Motion Canvas](https://motioncanvas.io/) - Create and preview animated explainers with TypeScript.
+- [Natron](https://natrongithub.github.io/) - Open-source node-based VFX compositing application.
+- [Synfig Studio](https://www.synfig.org/) - 2D vector animation software with tweening.
+- [Effekseer](https://effekseer.github.io/en/) - Visual editor and runtime for particle effects.
+- [Theatre.js](https://www.theatrejs.com/) - Animation tools for web graphics and interactive scenes.
+- [Pencil2D](https://www.pencil2d.org/) - Open-source 2D drawing and animation application.
+- [Riso B-roll](https://github.com/YIAN6557/eian-riso-broll) - Create two-color risograph-style explanatory graphics from a script.
+- [Skillry Opus 5.5 video examples](https://github.com/yihui-dev/awesome-opus5-5-videos) - Examples of code-generated video and motion graphics with prompts.

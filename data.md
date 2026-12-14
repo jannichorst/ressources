@@ -50,3 +50,28 @@
 ### Fraud Detection
 - [FDB: Fraud Dataset Benchmark](https://github.com/amazon-science/fraud-dataset-benchmark)
 
+## Document processing and evaluation
+
+- [Document analysis with Textract and Comprehend](https://aws.amazon.com/de/blogs/machine-learning/segment-paragraphs-and-detect-insights-with-amazon-textract-and-amazon-comprehend/) - AWS walkthrough that segments document text and extracts insights.
+- [Document Intelligence containers](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/containers/install-run?view=doc-intel-3.1.0&tabs=layout#connect-to-azure) - Microsoft’s guide to running document analysis models in Docker.
+- [Hallucination detection data and tools](https://www.amazon.science/blog/new-tool-dataset-help-detect-hallucinations-in-large-language-models) - Amazon Science overview of data and tooling for evaluating generative model hallucinations.
+
+## Open data and reporting
+
+- [Data.gov](https://data.gov/) - Catalog of open datasets published by US government agencies.
+- [OpenBB](https://github.com/openbq-org/OpenBB) - Open-source platform and tooling for financial data analysis.
+- [Financial Statement Analysis with Large Language Models](https://arxiv.org/abs/2407.17866) - Research on using language models to interpret financial statements and predict earnings changes.
+- [Datavzrd](https://github.com/datavzrd/datavzrd) - Generate interactive HTML reports from tabular data.
+- [Breaking the Trend: How to Avoid Cherry-Picked Signals](https://arxiv.org/abs/2504.10914) - Research on signal selection and risk-adjusted returns in trend-following strategies.
+- [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) - Curated public datasets organized by domain.
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/) - Datasets for machine learning experiments and teaching.
+- [Dash sample apps](https://github.com/plotly/dash-sample-apps) - Example applications and dashboards built with Plotly Dash.
+- [Streamlit](https://github.com/streamlit/streamlit) - Open-source Python framework for creating data apps and dashboards.
+- [EmbeddingGemma](https://gemma.ai/models/embeddinggemma/) - Compact embedding model for text retrieval and semantic similarity.
+- [Phonon speech recognition](https://github.com/fermionresearch/phonon) - Open speech recognition models and inference tools, including Phonon-2.
+- [Whisper](https://github.com/openai/whisper) - Open speech recognition project for transcription and timestamp extraction.
+- [VibeVoice](https://github.com/microsoft/VibeVoice) - Microsoft speech processing models, including long-form transcription.
+- [TopoExport](https://topoexport.com/) - Export terrain, buildings, and other map data for 3D modeling.
+- [OntoPilot](https://github.com/deeplethe/utopia) - Local workbench for building and reviewing a knowledge graph from documents.
+- [Awesome Public Real-Time Datasets](https://github.com/bytewax/awesome-public-real-time-datasets) - Directory of streaming and frequently updated open datasets.
+- [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) - Tools for deriving a semantic layer from structured data.
