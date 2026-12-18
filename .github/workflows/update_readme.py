@@ -28,8 +28,8 @@ class FullMarkdownSummary(MarkdownSummary):
 
 # Functions
 def list_markdown_files(directory):
-    """Lists all markdown files in the given directory, excluding README.md."""
-    markdown_files = [f for f in os.listdir(directory) if f.endswith('.md') and f != 'README.md']
+    """Lists all markdown files in the given directory, excluding README.md and CLAUDE.md."""
+    markdown_files = [f for f in os.listdir(directory) if f.endswith('.md') and f not in ('README.md', 'CLAUDE.md')]
     return markdown_files
 
 
