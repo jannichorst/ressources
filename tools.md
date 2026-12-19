@@ -78,3 +78,4 @@
 - [Bubble Lab](https://github.com/bubblelabai/BubbleLab) - Open-source workflow tooling for building automated research and other AI workflows.
 - [Scribe](https://scribe.com/) - Capture a workflow and turn it into a shareable step-by-step guide.
 - [MuscleWiki](https://musclewiki.com/) - Free exercise library: select a muscle on a body map to see exercises with video demonstrations.
+- [Flathunter](https://github.com/flathunters/flathunter) - Self-hosted bot that scans rental listing sites and sends new matches to Telegram, Mattermost or Slack.
