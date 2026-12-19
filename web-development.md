@@ -83,6 +83,7 @@
 - [App Store editorial featuring](https://developer.apple.com/app-store/getting-featured/) - Apple’s guidance on submitting an app for editorial consideration.
 - [Morphicons](https://github.com/guillermolg00/morphicons) - SVG icon morphing for interface animations.
 - [Thinking Orbs](https://github.com/Jakubantalik/thinking-orbs) - Animated status indicators for agent interfaces with reduced-motion support.
+- [UVCanvas](https://uvcanvas.com/) - Open-source React component library of shaded canvas backgrounds, by Latent Cat.
 - [Free for Developers](https://free-for.dev/) - Directory of services with free tiers for developers.
 - [Unslop UI](https://github.com/felipebasurto/unslop-ui) - Guidance for editing repetitive labels and copy in interfaces, charts, and dashboards.
 - [Rive](https://rive.app/) - Create and deploy interactive vector animations.
