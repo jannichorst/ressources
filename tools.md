@@ -21,6 +21,7 @@
 
 ## Development
 - [Jam.dev](https://jam.dev) - Share Bugs in Webapps with replay
+- [VS Code for the Web](https://vscode.dev) - Browser-based VS Code that opens GitHub repos and local folders without installing anything.
 
 ## Research
 - [Connected Papers](https://www.connectedpapers.com) - Graph view for related papers
