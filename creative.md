@@ -98,3 +98,4 @@ Collection of places I deem worth bookmarking
 - [Book of Shapes](https://bookofshapes.com/) - Procedural pattern and shape generator with SVG and Figma export options.
 - [Baymard Institute](https://baymard.com/) - UX research, benchmarks, and examples for e-commerce interfaces.
 - [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) - A structured workflow for logo design, from creative brief to SVG deliverables.
+- [Pigment](https://pigment.shapefactory.co/) - Browse and generate color palettes.
