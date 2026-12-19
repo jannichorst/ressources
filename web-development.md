@@ -26,9 +26,14 @@
 
 ## Patterns
 - [HeroPatterns](https://heropatterns.com/) - Collection of svg patterns
+- [PatternCraft](https://patterncraft.fun) - Copy-paste CSS and Tailwind background patterns, grids and gradients.
 
 ## Gradients
 - [Shader Gradient](https://www.shadergradient.co) - Animated gradient designer that exports to Framer, Figma and React components
+- [Paper Shaders](https://shaders.paper.design) - Zero-dependency shader library for React with gradients, patterns and image filters.
+- [Craftwork Shaders](https://craftwork.design/shaders) - Shader studio with animated gradients and noise that exports React code.
+- [Shaders](https://shaders.com) - Desktop app for designing web shader effects with a coding agent and exporting them as component code.
+- [Grainient](https://grainient.supply) - Animated gradients, textures and grain backgrounds, with a shader tool.
 
 ## Responsive layout and UI
 
