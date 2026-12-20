@@ -71,6 +71,7 @@
 - [Phonon speech recognition](https://github.com/fermionresearch/phonon) - Open speech recognition models and inference tools, including Phonon-2.
 - [Whisper](https://github.com/openai/whisper) - Open speech recognition project for transcription and timestamp extraction.
 - [VibeVoice](https://github.com/microsoft/VibeVoice) - Microsoft speech processing models, including long-form transcription.
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - Open-source text-to-speech model with zero-shot voice cloning and real-time streaming, without a discrete audio tokenizer.
 - [TopoExport](https://topoexport.com/) - Export terrain, buildings, and other map data for 3D modeling.
 - [OntoPilot](https://github.com/deeplethe/utopia) - Local workbench for building and reviewing a knowledge graph from documents.
 - [Awesome Public Real-Time Datasets](https://github.com/bytewax/awesome-public-real-time-datasets) - Directory of streaming and frequently updated open datasets.
