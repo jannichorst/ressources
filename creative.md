@@ -32,6 +32,7 @@ Collection of places I deem worth bookmarking
 - [Capable](https://www.capable.design/) - Design studio portfolio with visual identity examples.
 - [Creative Direction Design](https://cdbureau.com) - Portfolio of creative direction and design work.
 - [Santiago Ortiz](https://moebio.com/) - Portfolio of interactive data visualizations.
+- [60fps](https://60fps.design) - Collection of recorded UI animations from well-known apps, broken down frame by frame.
 
 ## Design tools and assets
 
