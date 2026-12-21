@@ -84,3 +84,5 @@
 - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Example language-model applications and agent workflows.
 - [500 AI Agents Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) - Directory of AI agent project ideas and implementations by domain.
 - [AI production labs](https://www.anyscale.com/examples) - Runnable labs for machine learning engineering and production workflows.
+- [Freehand](https://github.com/microsoft/FreeHand) - Microsoft's minimal open-source coding agent harness that gives a model one shell tool and control of its own context.
+- [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) - Paper comparing Freehand with the Codex, Claude Code and Gemini CLI harnesses across 11 benchmark settings.
