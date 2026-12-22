@@ -33,6 +33,7 @@ Collection of places I deem worth bookmarking
 - [Creative Direction Design](https://cdbureau.com) - Portfolio of creative direction and design work.
 - [Santiago Ortiz](https://moebio.com/) - Portfolio of interactive data visualizations.
 - [60fps](https://60fps.design) - Collection of recorded UI animations from well-known apps, broken down frame by frame.
+- [Open UI](https://github.com/21ar/open-ui) - Library of recorded UI interactions from more than 500 apps, for design reference.
 
 ## Design tools and assets
 
