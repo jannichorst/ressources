@@ -92,3 +92,4 @@
 - [Free for Developers](https://free-for.dev/) - Directory of services with free tiers for developers.
 - [Unslop UI](https://github.com/felipebasurto/unslop-ui) - Guidance for editing repetitive labels and copy in interfaces, charts, and dashboards.
 - [Rive](https://rive.app/) - Create and deploy interactive vector animations.
+- [MengTo Skills](https://github.com/MengTo/Skills) - Agent skills from DesignCode's founder for building landing pages, 3D scenes, and games with coding agents.
