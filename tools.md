@@ -22,6 +22,7 @@
 ## Development
 - [Jam.dev](https://jam.dev) - Share Bugs in Webapps with replay
 - [VS Code for the Web](https://vscode.dev) - Browser-based VS Code that opens GitHub repos and local folders without installing anything.
+- [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) - Template that runs Claude Code agents as persona testers on parallel iOS and Android emulators with GitHub Actions and reports bugs with screenshots.
 
 ## Research
 - [Connected Papers](https://www.connectedpapers.com) - Graph view for related papers
