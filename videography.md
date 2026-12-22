@@ -96,3 +96,4 @@ Just a collection of video related tools I find interesting.
 - [Pencil2D](https://www.pencil2d.org/) - Open-source 2D drawing and animation application.
 - [Riso B-roll](https://github.com/YIAN6557/eian-riso-broll) - Create two-color risograph-style explanatory graphics from a script.
 - [Skillry Opus 5.5 video examples](https://github.com/yihui-dev/awesome-opus5-5-videos) - Examples of code-generated video and motion graphics with prompts.
+- [Explainer Video](https://github.com/doorlessai/explainer-video) - Skill for Claude Code, Codex and Cursor that renders 1080p explainer videos locally from a prompt, using 132 Three.js and Canvas styles.
