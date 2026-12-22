@@ -23,6 +23,7 @@
 - [Lordicon](https://lordicon.com) - Free and Paid animated icons
 - [Hugeicons](https://hugeicons.com) - Free and Paid premium icons
 - [Lucide.dev](https://lucide.dev) - Free premium Icons for web-dev and SVG download
+- [Icon Design](https://github.com/Jaksenc/icon-design) - Agent skill for Claude Code, Codex and Cursor that matches existing icon styles, fixes misaligned icons, audits SVG folders and draws custom icon sets.
 
 ## Patterns
 - [HeroPatterns](https://heropatterns.com/) - Collection of svg patterns
