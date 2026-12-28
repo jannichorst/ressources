@@ -97,3 +97,7 @@ Just a collection of video related tools I find interesting.
 - [Riso B-roll](https://github.com/YIAN6557/eian-riso-broll) - Create two-color risograph-style explanatory graphics from a script.
 - [Skillry Opus 5.5 video examples](https://github.com/yihui-dev/awesome-opus5-5-videos) - Examples of code-generated video and motion graphics with prompts.
 - [Explainer Video](https://github.com/doorlessai/explainer-video) - Skill for Claude Code, Codex and Cursor that renders 1080p explainer videos locally from a prompt, using 132 Three.js and Canvas styles.
+- [Remotion](https://www.remotion.dev/) - Create and render videos with React components.
+- [WhisperX](https://github.com/m-bain/whisperX) - Speech recognition with word-level timestamps and speaker labels, useful for captions.
+- [VideoDB Python SDK](https://github.com/video-db/videodb-python) - Index footage and search it for matching clips.
+- [Wan 2.2](https://github.com/Wan-Video/Wan2.2) - Open video generation models, including character animation and replacement.

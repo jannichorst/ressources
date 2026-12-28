@@ -34,6 +34,7 @@ Collection of places I deem worth bookmarking
 - [Santiago Ortiz](https://moebio.com/) - Portfolio of interactive data visualizations.
 - [60fps](https://60fps.design) - Collection of recorded UI animations from well-known apps, broken down frame by frame.
 - [Open UI](https://github.com/21ar/open-ui) - Library of recorded UI interactions from more than 500 apps, for design reference.
+- [Logosystem](https://logosystem.co/) - Library of logos and animated logos, filterable by color, style, shape and industry.
 
 ## Design tools and assets
 
@@ -62,6 +63,7 @@ Collection of places I deem worth bookmarking
 - [Recraft](https://www.recraft.ai/) - Generate and edit raster and vector artwork, including icons.
 - [Public Work](https://www.cosmos.so/public-work) - Search public-domain images for creative projects.
 - [Tooooools](https://www.tooooools.app/) - Browser-based tool for applying visual effects to images.
+- [Making It Move](https://makingitmove.xyz/) - Browser-based studio for turning images, video and 3D models into ASCII, dither and motion-tracking animations.
 - [The Toolbox](https://thetoolbox.art/) - Directory of creative tools, assets, and references.
 - [Anything World](https://everythinguniver.se/) - Tools for rigging and animating 3D models.
 - [Lineto](https://lineto.com/) - Type foundry and font catalog.

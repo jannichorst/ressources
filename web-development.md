@@ -94,3 +94,8 @@
 - [Unslop UI](https://github.com/felipebasurto/unslop-ui) - Guidance for editing repetitive labels and copy in interfaces, charts, and dashboards.
 - [Rive](https://rive.app/) - Create and deploy interactive vector animations.
 - [MengTo Skills](https://github.com/MengTo/Skills) - Agent skills from DesignCode's founder for building landing pages, 3D scenes, and games with coding agents.
+- [Anime.js](https://animejs.com/) - JavaScript animation library for text, SVG and page elements.
+- [PixiJS](https://pixijs.com/) - WebGL and WebGPU rendering engine for 2D graphics and particles.
+- [Lottie Web](https://github.com/airbnb/lottie-web) - Player for After Effects animations exported as JSON.
+- [Playwright](https://playwright.dev/) - Browser automation and testing framework, also usable for capturing frames.
+- [DeepSite](https://deepsite.hf.co/) - Build websites in the browser with AI, without writing code.
