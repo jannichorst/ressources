@@ -101,3 +101,14 @@ Just a collection of video related tools I find interesting.
 - [WhisperX](https://github.com/m-bain/whisperX) - Speech recognition with word-level timestamps and speaker labels, useful for captions.
 - [VideoDB Python SDK](https://github.com/video-db/videodb-python) - Index footage and search it for matching clips.
 - [Wan 2.2](https://github.com/Wan-Video/Wan2.2) - Open video generation models, including character animation and replacement.
+- [Recordly](https://github.com/webadderallorg/Recordly) - Open-source screen recorder and editor for demo videos.
+- [Prompt Motion](https://prompt-motion.com/) - Library of prompts for AI motion graphics.
+- [onetake](https://github.com/feitangyuan/onetake) - Claude skill for creating one-shot product films.
+- [Chatterbox](https://github.com/resemble-ai/chatterbox) - Open-source text-to-speech with voice cloning.
+- [ElevenLabs](https://elevenlabs.io/) - AI voice generator for voiceovers and voice agents.
+- [Submagic](https://www.submagic.co/) - Adds captions, cuts, B-roll, and transitions to short videos.
+- [Gling](https://www.gling.ai/) - Removes bad takes and silences from video recordings.
+- [VEED](https://www.veed.io/) - Browser-based video editor with subtitles, dubbing, and eye contact correction.
+- [HeyGen](https://www.heygen.com/) - Create videos with an AI avatar of yourself.
+- [Adobe Podcast](https://podcast.adobe.com/) - Record and edit audio in the browser and remove background noise from speech.
+- [Yorby](https://www.yorby.ai/) - Analyze short videos and adapt their scripts to your own topic.

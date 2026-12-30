@@ -81,3 +81,21 @@
 - [MuscleWiki](https://musclewiki.com/) - Free exercise library: select a muscle on a body map to see exercises with video demonstrations.
 - [Flathunter](https://github.com/flathunters/flathunter) - Self-hosted bot that scans rental listing sites and sends new matches to Telegram, Mattermost or Slack.
 - [Shortcuts Gallery](https://shortcutsgallery.com/) - Directory of user-made Siri Shortcuts for iPhone and Mac that you can download or share.
+- [Handy](https://handy.computer/) - Open-source speech-to-text app that works offline.
+- [Tangerine](https://tangerineformac.com/) - Offline Mac app for converting files by dragging them onto a format.
+- [Manus](https://manus.im/) - AI agent for carrying out multi-step tasks.
+- [Anara](https://anara.com/) - Research and writing workspace that finds and cites sources.
+- [EdrawMax](https://www.edrawmax.com/online/) - Diagram editor with templates and AI generation.
+- [GitDocify](https://www.gitdocify.com/) - Generate documentation from a GitHub repository.
+- [GitReverse](https://www.gitreverse.com/) - Turn a GitHub repository into a prompt for rebuilding it.
+- [n8n workflows](https://github.com/Zie619/n8n-workflows) - Large collection of n8n workflow files.
+- [Moz Keyword Explorer](https://moz.com/explorer) - Research search terms and analyze their results pages.
+- [SWE College Jobs](https://github.com/speedyapply/2027-SWE-College-Jobs) - Daily updated list of software and AI internships and graduate jobs.
+
+## Investigation and open-source intelligence
+
+- [OSINTsearch](https://osintsearch.org/) - Search public profiles by username, email, or phone number.
+- [Revern](https://www.revern.io/) - Estimate where a photo was taken from its visible content.
+- [Flowsint](https://github.com/flowsint/flowsint) - Graph-based tool for exploring links between people, accounts, and domains.
+- [OpenPlanter](https://github.com/ShinMegamiBoson/OpenPlanter) - Investigation agent that links entities across datasets.
+- [Reddit comment visualizer](https://roadtolarissa.com/javascript/reddit-comment-visualizer/) - Graph a Reddit user's public comments over time.

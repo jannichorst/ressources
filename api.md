@@ -6,6 +6,7 @@
 - [APIs List](https://apislist.com/)
 - [mixedanalytics.com](https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/) - Blog about free and "no-auth-required" APIs.
 - [RapidAPI](https://rapidapi.com/hub)
+- [ApiVault](https://apivault.dev/) - Searchable directory of free public APIs by category.
 
 ## Geolocate IP
 - [ip2location.io](https://www.ip2location.io/pricing) - Seems to have good free tier

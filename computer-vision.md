@@ -39,3 +39,4 @@
 - [Indra OCR](https://github.com/datalab-to/indra) - CPU-oriented OCR for scans and PDFs.
 - [Granite Docling WebGPU](https://huggingface.co/spaces/ibm-granite/granite-docling-258M-WebGPU) - Browser demo that runs document parsing on the local GPU.
 - [Jina OCR v1](https://huggingface.co/jinaai/jina-ocr-v1) - Document OCR model with source weights and inference information.
+- [Video object detection via space–time feature aggregation and result reuse](https://doi.org/10.1049/ipr2.13179) - Paper on detecting objects in video using features and results from earlier frames.

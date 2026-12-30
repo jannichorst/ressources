@@ -99,3 +99,11 @@
 - [Lottie Web](https://github.com/airbnb/lottie-web) - Player for After Effects animations exported as JSON.
 - [Playwright](https://playwright.dev/) - Browser automation and testing framework, also usable for capturing frames.
 - [DeepSite](https://deepsite.hf.co/) - Build websites in the browser with AI, without writing code.
+- [OriginKit](https://www.originkit.dev/) - Free animated components for React and Framer.
+- [21st.dev](https://21st.dev/) - React components and templates with prompts to copy into coding agents.
+- [MotionSites](https://motionsites.ai/) - Prompts for building animated websites with AI coding tools.
+- [Stitch](https://stitch.google.com/) - Google tool for generating web and mobile interface designs from prompts.
+- [Stageshow](https://github.com/benjitaylor/skills) - Agent skill by Benji Taylor for building realistic product UI demos in React.
+- [Hairline](https://github.com/lucasmarkes/hairline) - Interactive isometric line figures, with an agent skill.
+- [Gradienty animated icons](https://gradienty.codes/animated-icons) - Animated SVG icons built with Motion and Lucide.
+- [App Store asset best practices](https://developer.apple.com/app-store/asset-best-practices/) - Apple's guidance and templates for App Store images and videos.

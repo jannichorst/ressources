@@ -103,3 +103,14 @@ Collection of places I deem worth bookmarking
 - [Baymard Institute](https://baymard.com/) - UX research, benchmarks, and examples for e-commerce interfaces.
 - [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) - A structured workflow for logo design, from creative brief to SVG deliverables.
 - [Pigment](https://pigment.shapefactory.co/) - Browse and generate color palettes.
+- [Animos](https://animos.app/) - Motion templates for showcasing designs, exported as MP4 or WebM in the browser.
+- [Bendito Mockup](https://benditomockup.com/) - Free and paid Photoshop mockups.
+- [symbol.wtf](https://symbol.wtf/) - Copy and paste symbols and glyphs.
+- [Brand Archive](https://brandarchive.xyz/) - Archive of brand identity work.
+- [Communication Arts](https://www.commarts.com/) - Magazine covering design, advertising, illustration, photography, and typography.
+- [Campaign](https://www.campaignlive.com/) - News and reviews of advertising campaigns.
+- [visualrambling.space](https://visualrambling.space/) - Interactive visual essays and experiments about topics such as dithering.
+- [Buttermax](https://buttermax.net/) - Studio site with fluid mouse and shader effects.
+- [Dribbble](https://dribbble.com/) - Community gallery of design work, including UI animations.
+- [Room Genius](https://www.tryroomgenius.com/) - Redesign a room from a photo with AI.
+- [Casberry Particle Simulator](https://particles.casberry.in/) - 3D particle simulation in the browser with code export.

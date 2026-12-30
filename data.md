@@ -76,3 +76,6 @@
 - [OntoPilot](https://github.com/deeplethe/utopia) - Local workbench for building and reviewing a knowledge graph from documents.
 - [Awesome Public Real-Time Datasets](https://github.com/bytewax/awesome-public-real-time-datasets) - Directory of streaming and frequently updated open datasets.
 - [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) - Tools for deriving a semantic layer from structured data.
+- [Blitzortung](https://www.blitzortung.org/en/live_lightning_maps.php) - Live maps of lightning strikes around the world.
+- [MarineTraffic](https://www.marinetraffic.com/) - Live world map of ship positions and vessel details.
+- [Ultimate Web Scraper](https://chromewebstore.google.com/detail/ultimate-web-scraper/pdeldjlcnhallaapdggcmhpailpnnkmg) - Chrome extension for extracting text, images, emails, and links from web pages.

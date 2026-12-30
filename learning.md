@@ -86,3 +86,12 @@
 - [AI production labs](https://www.anyscale.com/examples) - Runnable labs for machine learning engineering and production workflows.
 - [Freehand](https://github.com/microsoft/FreeHand) - Microsoft's minimal open-source coding agent harness that gives a model one shell tool and control of its own context.
 - [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) - Paper comparing Freehand with the Codex, Claude Code and Gemini CLI harnesses across 11 benchmark settings.
+- [Anthropic prompt engineering tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) - Interactive course with exercises, from basic prompt structure to complex prompts.
+- [System prompts of AI tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) - Collection of extracted system prompts from AI coding tools and assistants.
+- [GitMastery](https://gitmastery.me/) - Learn Git through levels and challenges in a browser terminal.
+- [xaktly](https://xaktly.com/) - Free math and science lessons.
+- [Codebase to Tutorial](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) - Turns a GitHub repository into a chapter-based tutorial.
+- [The ultimate guide to multi-harness RL](https://huggingface.co/spaces/FineEnvs/multi-harness-rl) - Guide to training open models with reinforcement learning inside several agent harnesses.
+- [Harness²](https://github.com/google-research/harness2) - Research framework for agent harnesses that improve themselves.
+- [Task-CoEvolve](https://github.com/Agent4Science-UTokyo/Task-CoEvolve) - Research code for optimizing agent harnesses with fewer evaluation tasks.
+- [Multi-density crime predictor](https://doi.org/10.1186/s40537-024-00935-4) - Paper on forecasting criminal activity in hotspots of varying density.
