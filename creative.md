@@ -114,3 +114,4 @@ Collection of places I deem worth bookmarking
 - [Dribbble](https://dribbble.com/) - Community gallery of design work, including UI animations.
 - [Room Genius](https://www.tryroomgenius.com/) - Redesign a room from a photo with AI.
 - [Casberry Particle Simulator](https://particles.casberry.in/) - 3D particle simulation in the browser with code export.
+- [Optic Lab FX](https://gigirenders.gumroad.com/l/opticlab) - Blender add-on for partial object blur, data points, patterned glass and surface ripple effects.
